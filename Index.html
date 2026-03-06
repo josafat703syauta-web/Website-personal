@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear | Marketplace Gadget Modern</title>
+    <style>
+        :root {
+            --primary: #00AA5B; /* Hijau khas marketplace */
+            --secondary: #f3f4f5;
+            --text: #31353B;
+            --price: #fa591d;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f9f9f9; color: var(--text); }
+        header { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 24px; font-weight: bold; color: var(--primary); }
+        
+        .container { width: 90%; max-width: 1200px; margin: 20px auto; }
+        
+        /* Grid Produk */
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 8px; overflow: hidden; border: 1px solid #e5e7e9; transition: transform 0.2s; cursor: pointer; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 12px; }
+        .product-name { font-size: 14px; margin-bottom: 8px; height: 40px; overflow: hidden; }
+        .price { font-weight: bold; color: var(--price); font-size: 16px; }
+        .desc { font-size: 12px; color: #6d7588; margin-top: 5px; }
+
+        /* Form Pemesanan */
+        .order-section { background: white; padding: 30px; border-radius: 8px; margin-top: 50px; border: 1px solid #e5e7e9; }
+        h2 { border-bottom: 2px solid var(--primary); display: inline-block; padding-bottom: 5px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        button { background: var(--primary); color: white; border: none; padding: 12px 25px; border-radius: 5px; font-weight: bold; cursor: pointer; width: 100%; font-size: 16px; }
+        button:hover { background: #008f4d; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">TechGear.</div>
+    <nav>Cari Gadget Impianmu</nav>
+</header>
+
+<div class="container">
+    <h2>Daftar Produk Terpopuler</h2>
+    <div class="product-grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphone">
+            <div class="card-content">
+                <div class="product-name">SonicPro Wireless Over-Ear Headphone - Black Edition</div>
+                <div class="price">Rp 1.250.000</div>
+                <div class="desc">Suara jernih dengan fitur Noise Cancelling aktif.</div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+            <div class="card-content">
+                <div class="product-name">SmartWatch X7 Series - Waterproof & Health Tracker</div>
+                <div class="price">Rp 850.000</div>
+                <div class="desc">Pantau detak jantung dan langkah kakimu setiap hari.</div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500" alt="Mechanical Keyboard">
+            <div class="card-content">
+                <div class="product-name">MechKey RGB Gaming Keyboard - Blue Switch</div>
+                <div class="price">Rp 600.000</div>
+                <div class="desc">Klik yang memuaskan dengan lampu RGB custom.</div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=500" alt="Watch">
+            <div class="card-content">
+                <div class="product-name">Minimalist Analog Watch - Leather Strap Brown</div>
+                <div class="price">Rp 450.000</div>
+                <div class="desc">Tampil elegan dalam setiap pertemuan formal.</div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Controller">
+            <div class="card-content">
+                <div class="product-name">Pro Gamer Controller - Bluetooth Support PC/Console</div>
+                <div class="price">Rp 750.000</div>
+                <div class="desc">Kontrol presisi tinggi untuk pengalaman gaming maksimal.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="order-section">
+        <h2>Form Pemesanan Cepat</h2>
+        <form action="#">
+            <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" placeholder="Contoh: Budi Santoso" required>
+            </div>
+            <div class="form-group">
+                <label>Produk yang Dipilih</label>
+                <select required>
+                    <option value="">-- Pilih Produk --</option>
+                    <option>SonicPro Wireless Headphone</option>
+                    <option>SmartWatch X7 Series</option>
+                    <option>MechKey RGB Keyboard</option>
+                    <option>Minimalist Analog Watch</option>
+                    <option>Pro Gamer Controller</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Jumlah</label>
+                <input type="number" min="1" value="1">
+            </div>
+            <div class="form-group">
+                <label>Alamat Pengiriman</label>
+                <textarea rows="3" placeholder="Jl. Mawar No. 123, Jakarta"></textarea>
+            </div>
+            <button type="submit">Beli Sekarang</button>
+        </form>
+    </div>
+</div>
+
+<footer style="text-align: center; padding: 40px; color: #888; font-size: 14px;">
+    &copy; 2026 TechGear Indonesia. Dibuat dengan penuh gaya.
+</footer>
+
+</body>
+</html>
+
